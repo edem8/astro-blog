@@ -9,10 +9,12 @@
     "astro": "astro"
   },
   "devDependencies": {
-    "astro": "^5.18.0",
-    "typescript": "^6.0.2"
+    "astro": "^6.1.6",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.18"
+    "@astrojs/preact": "^5.1.1",
+    "@astrojs/rss": "^4.0.18",
+    "preact": "^10.29.1"
   }
 }
